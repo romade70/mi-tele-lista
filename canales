@@ -35,6 +35,8 @@ https://cdn.streamhispanatv.net:3531/live/tvsretrogtlive.m3u8
 http://45.173.231.22:8000/play/a0cr/index.m3u8
 #EXTINF:0, PELIMEX
 https://amg00658-amg00658c95-canelatv-international-6696.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-pelimexta-canelatvinternational/playlist.m3u8
+#EXTINF:0, AXN LATINO
+http://138.121.15.230:9002/AXN/index.m3u8
 #EXTINF:0, POP CORN CENTRAL
 https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 #EXTINF:0, Caricaturas Niños
