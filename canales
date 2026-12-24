@@ -56,7 +56,7 @@ https://vtm1.msinteractiva.com/teleclasica/teleclasica/playlist.m3u8?hls_ctx=prt
 #EXTINF:0, BEST CLASICOS
 https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
 #EXTINF:0, AMC
-https://www.cxtvenvivo.com/tv-en-vivo/streamUrl
+https://amc-amcespanol-1-us.plex.wurl.tv/4300.m3u8
 #EXTINF:0, Canal Retro TV
 https://stream.enlineatv.net/hls/retrotv/1_2/index.m3u8?tkn=1091398462
 #EXTINF:-1, HBO 2
