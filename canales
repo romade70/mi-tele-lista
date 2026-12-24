@@ -3,8 +3,6 @@
 https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
 #EXTINF:-1 tvg-id="ImagenTV.mx@SD",Imagen TV (1080p)
 https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
-#EXTINF:0,N+ Foro TV
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798105414/ei/5pQsa9nuIsD0vPEPtb-N2AE/ip/2806:101e:3:32d5:3cd7:dc91:e1bc:2318/id/p2AzyIEuFak.2/itag/95/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D136/rqh/1/hls_chunk_host/rr1---sn-0opoxu-ahhe.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/gcr/mx/ss/1/ssa/1/bui/AZIlyCj91fdzftkhK8YPQYCaroQRRMJzMPloOmGMI8-_RX1vo5Bzcfug_0BhfEVYB1rtjCM5ImBKyU_l/spc/nfZ8ZpZlfCPEjn4Xh_COBn8-YVSEgVddazNnMNPyt8Lbi1lul-ZtQLQjrPwE/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1142875/met/1798083815,/mh/0X/mm/44/mn/sn-0opoxu-ahhe/ms/lva/mv/m/mvi/1/pl/51/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52338435,52406350/mt/1798083405/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,gcr,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgSdNHZ5DbiJWY2yYUYcId_Gvtr0cG2i1XdySg8080xQwCIQCGdJjHODvixciYebRkb6ip5gpHQLebkxTsFUTD3r_XgA%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgKwklm7eyAyRzoXaAhf-DqGlEiIpDEyCS64sje0nLKgACIFQGcuzqLphhzVhvImrLJnNwlEOvdh3B6e0l9axhsnL_/playlist/index.m3u8
 #EXTINF:0,Canal de las Estrellas Televisa
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index_4.m3u8
 #EXTINF:-1, Canal 4 TV
