@@ -19,8 +19,6 @@ https://vivo.canaloncelive.tv/oncedos/ngrp:pruebachunks_all/playlist.m3u8
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
 #EXTINF:0, FRANCE 24
 https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
-#EXTINF:0, Caracol HD
-http://181.78.14.26:4000/play/a00d/index.m3u8
 #EXTINF:0, MAX TV RETRO
 https://tvstreaming.albpo.com/memfs/b55226da-30ec-434a-9090-166df8a37d5b.m3u8
 #EXTINF:0, WISE TV
@@ -35,8 +33,6 @@ https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
 https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSRetro.gt@SD" tvg-logo="https://i.imgur.com/jdnHci0.png" group-title="Classic",TVS Retro (720p)
 https://cdn.streamhispanatv.net:3531/live/tvsretrogtlive.m3u8
-#EXTINF:11, NUESTRA TELE 
-http://45.173.231.22:8000/play/a0cr/index.m3u8
 #EXTINF:0, PELIMEX
 https://amg00658-amg00658c95-canelatv-international-6696.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-pelimexta-canelatvinternational/playlist.m3u8
 #EXTINF:0, AXN LATINO
@@ -55,8 +51,6 @@ https://vtm1.msinteractiva.com/teleclasica/teleclasica/playlist.m3u8?hls_ctx=prt
 https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
 #EXTINF:0, AMC
 https://amc-amcespanol-1-us.plex.wurl.tv/4300.m3u8
-#EXTINF:0, Canal Retro TV
-https://stream.enlineatv.net/hls/retrotv/1_2/index.m3u8?tkn=1091398462
 #EXTINF:-1, HBO 2
 https://streaming.onnethn.com/HBO2/playlist.m3u8
 #EXTINF:-1, MAX CINE MOVIES
