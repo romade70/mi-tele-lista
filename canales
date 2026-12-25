@@ -11,6 +11,8 @@ https://5f1af61612fb5.streamlock.net/tv4/tv4.smil/.m3u8
 http://45.5.118.152:8000/play/a03i/index.m3u8
 #EXTINF:0,Azteca 7 (1080p)
 http://187.245.231.226:8000/play/a0uz/index.m3u8
+#EXTINF:0, Canal 9 TV
+https://5ca9af4645e15.streamlock.net/nuevetv/videonuevetv/chunklist_w1736945143.m3u8
 #EXTINF:18, Canal 11
 https://vivo.canaloncelive.tv/secureoncedos/oncedigital/chunklist.m3u8
 #EXTINF:0, Canal 14
