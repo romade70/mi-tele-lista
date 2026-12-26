@@ -37,6 +37,8 @@ https://d3rciv7av2te5a.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83da
 https://movil.ejeserver.com/live/teledoradahd.m3u8
 #EXTINF:0, EL CHAVO
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
+#EXTINF:60, UNA FAMILIA DE 10
+https://linear-450.frequency.stream/mt/vizio/450/hls/master/playlist.m3u8
 #EXTINF:60, MR BEAN ANIMADO
 https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSRetro.gt@SD" tvg-logo="https://i.imgur.com/jdnHci0.png" group-title="Classic",TVS Retro (720p)
@@ -65,6 +67,8 @@ https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/ts-eu-w1-n2/p
 https://vtm1.msinteractiva.com/teleclasica/teleclasica/playlist.m3u8?hls_ctx=prt6u638
 #EXTINF:0, BEST CLASICOS
 https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
+#EXTINF:0, LATINO CLASSIC
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4d419a88-a62c-496f-b8a1-984e746f8259/manifest.m3u8
 #EXTINF:0, AMC
 https://amc-amcespanol-1-us.plex.wurl.tv/4300.m3u8
 #EXTINF:-1, HBO 2
