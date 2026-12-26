@@ -320,6 +320,8 @@ https://jukin-peopleareawesome-2-mx.samsung.wurl.tv/playlist.m3u8
 https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 #EXTINF:0,Presumiendo México (720p)
 https://60417ddeaf0d9.streamlock.net/telemetrika/smil:telemetrika.smil/playlist.m3u8
+#EXTINF:0, ATV COLOMBIA
+https://movil.ejeserver.com/live/atvcol.m3u8
 #EXTINF:0,PSN (288p)
 https://srspsn.live/live/livestream.m3u8
 #EXTINF:0,PSN Canal 45.2 (288p)
