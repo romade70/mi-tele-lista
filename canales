@@ -228,6 +228,8 @@ http://200.229.147.210:9999/play/a00l/index.m3u8
 https://amg00658-amg00658c66-canelatv-international-5554.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-cineromanticoappta-canelatvinternational/playlist.m3u8
 #EXTINF:0, Cine Cosmos
 https://canaletaplus.com:3922/live/cosmoslive.m3u8
+#EXTINF:0, CINE WESTERN
+https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
 #EXTINF:0,ICRTV Colima (1080p)
 https://5fc584f3f19c9.streamlock.net/icrtvcolima/smil:icrtvcolima.smil/playlist.m3u8
 #EXTINF:27,IERTBCS Canal 8 La Paz (1080p) [Not 24/7]
