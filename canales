@@ -194,6 +194,8 @@ https://vd01.streaminghd.net.ar:3113/hybrid/play.m3u8
 https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8
 #EXTINF:0,Exa TV
 http://190.61.90.17:40000/play/a0hk/index.m3u8
+#EXTINF:0, RTVE ESPAÑA
+https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
 #EXTINF:0,Expresa TV (720p)
 https://5ca9af4645e15.streamlock.net/teleradio/smil:teleradio.smil/playlist.m3u8
 #EXTINF:0,Failarmy International (720p)
