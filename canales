@@ -21,6 +21,8 @@ https://vivo.canaloncelive.tv/oncedos/ngrp:pruebachunks_all/playlist.m3u8
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
 #EXTINF:0, FRANCE 24
 https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
+#EXTINF:0, RETRO PLUS CINE
+https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly9zcnQwMS5sb2dpY2Fob3N0LmNvbS5ici9zZW5hbDMvaW5kZXgubTN1OD9QbGF5bGlzdE0zVUNM&t=4a619d97dae55c2c
 #EXTINF:0, MAX TV RETRO
 https://tvstreaming.albpo.com/memfs/b55226da-30ec-434a-9090-166df8a37d5b.m3u8
 #EXTINF:0, LA FEA + BELLA
