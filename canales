@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:0,Azteca Uno +1 (720p)
 https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
-#EXTINF:0, tvg-id="ImagenTV.mx@SD",Imagen TV (1080p)
+#EXTINF:30 tvg-id="ImagenTV.mx@SD",Imagen TV (1080p)
 https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
 #EXTINF:30,N+ FORO TV
 #EXTVLCOPT:network-caching=1000
