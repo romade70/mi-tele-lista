@@ -3,10 +3,9 @@
 https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
 #EXTINF:30 tvg-id="ImagenTV.mx@SD",Imagen TV (1080p)
 https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
-#EXTINF:30,N+ FORO TV
+#EXTINF:30,N+ FORO 24 H3
 #EXTVLCOPT:network-caching=1000
-https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly9ub3R1c2FhdXRoLnVuaXZpc2lvbi5jb20vYXBpL3YzL2FrYW1haS1hdXRoL3Rva2VuLWF1dGg_dXJsPWh0dHBzOi8vY2hhbm5lbDAyc2VjdXJlLW5vdHVzYS5ha2FtYWl6ZWQubmV0L2hscy9saXZlLzIwMjM5MTQvZXZlbnQwMS9pbmRleC5tM3U4JnJlZGlyZWN0PXRydWU&t=4a619d97dae55c2c
-#EXTINF:0,Canal de las Estrellas Televisa
+https://spinoff.link/coleccion/play.php?u=aHR0cHM6Ly9ub3R1c2FhdXRoLnVuaXZpc2lvbi5jb20vYXBpL3YzL2FrYW1haS1hdXRoL3Rva2VuLWF1dGg_dXJsPWh0dHBzOi8vY2hhbm5lbDAyc2VjdXJlLW5vdHVzYS5ha2FtYWl6ZWQubmV0L2hscy9saXZlLzIwMjM5MTQvZXZlbnQwMS9pbmRleC5tM3U4JnJlZGlyZWN0PXRydWU&t=ea8f8808d818e0eb#EXTINF:0,Canal de las Estrellas Televisa
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index_4.m3u8
 #EXTINF:0, Canal 4 TV
 https://5f1af61612fb5.streamlock.net/tv4/tv4.smil/.m3u8
