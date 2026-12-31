@@ -40,6 +40,8 @@ https://nlb2-live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8
 https://edge.enhdtv.com/8150/index.m3u8
 #EXTINF:0, HISTORIA
 https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
+#EXTINF:0, National Geografic
+http://138.121.15.230:9002/NAT-GEO/index.m3u8
 #EXTINF:0, TELEMUNDO ACION
 https://d3rciv7av2te5a.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-plex/136975a5-92ef-44c2-b2f3-f07954bdc2ec/0.m3u8
 #EXTINF:0, MAS TELEVISION
